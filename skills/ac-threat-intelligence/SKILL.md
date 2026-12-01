@@ -4,7 +4,7 @@ description: 'Producing and using cyber threat intelligence: priority intelligen
 license: MIT
 metadata:
   domain: security-hardening
-status: seedling
+  status: seedling
 ---
 
 # Threat intelligence

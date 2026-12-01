@@ -4,7 +4,7 @@ description: 'Structuring and making a consequential decision under uncertainty:
 license: MIT
 metadata:
   domain: critical-thinking
-status: seedling
+  status: seedling
 ---
 
 # Decision analysis

@@ -4,7 +4,7 @@ description: 'Estimating causal effects rather than associations: the causal que
 license: MIT
 metadata:
   domain: critical-thinking
-status: seedling
+  status: seedling
 ---
 
 # Causal inference

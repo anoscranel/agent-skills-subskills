@@ -4,7 +4,7 @@ description: 'Writing medical and clinical documents that are accurate, clear an
 license: MIT
 metadata:
   domain: writing
-status: seedling
+  status: seedling
 ---
 
 # Medical writing

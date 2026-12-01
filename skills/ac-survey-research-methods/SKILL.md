@@ -4,7 +4,7 @@ description: 'Designing and running a survey that measures what it claims to: th
 license: MIT
 metadata:
   domain: research-operations
-status: seedling
+  status: seedling
 ---
 
 # Survey research methods

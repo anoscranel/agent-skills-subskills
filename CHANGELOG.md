@@ -2,6 +2,30 @@
 
 All notable changes to this pack. Versions follow [SemVer](https://semver.org/).
 
+## 1.7.0 — 2026-12-01
+
+### Fixed (foundation)
+- All 252 routers now carry `status` in `metadata.status`, not as a top-level field. The public Agent Skills validator rejects unexpected top-level keys; the pack now passes its own spec-frontmatter claim (252 of 252).
+- Four damaged router descriptions (ac-code-construction, ac-codebase-maintenance, ac-reliability, ac-testing) repaired: adjacent quoted triggers with missing separators.
+- A code fence in ac-software-engineering-standards/subskills/secure-sdlc.md opened inline and closed standalone, hiding rendered headings. Fence repaired.
+- Corrected two false claims in docs/PROOF.md: the spec-frontmatter row now matches the real allowed-field set, and the "longest leaf body / no length linter" line now states the actual 450–650 whole-file band and reference-leaf exemption.
+
+### Changed (substantive, from the independent v1.6.0 re-audit)
+- ac-threat-intelligence: TLP:AMBER is need-to-know within the organisation **and its clients** (AMBER+STRICT is organisation-only).
+- ac-edge-ml-deployment: NNAPI is deprecated in Android 15.
+- ac-funding-and-basis: inverse-contract funding divides position size by mark price.
+- ac-causal-inference: IV for a complier LATE requires monotonicity (no defiers).
+- ac-fund-reporting-and-metrics: TVPI uses paid-in capital and equals DPI + RVPI.
+- ac-subskills-author: vocabulary owners now name ac-agent-guardrails and ac-medical-writing.
+
+### Added
+- `ac-recruitment` (collaboration, 7 leaves), repaired after an independent hiring-method review: structured situational interviews are valid alongside behavioural, work-sample validity is revised (~.33 per Sackett et al. 2022), and adverse-impact screening uses the four-fifths rule as a screen, not proof or safe harbour.
+
+### Verification
+- Public spec field/name/description checks: 252 of 252 PASS. Structure lint and security scan: 252 of 252 PASS. Strict YAML: 1971 of 1971 PASS. A cue-free routing challenge scored 20 of 20 exact-first in the re-audit; the evidence is archived in the audit board, not shipped, so treat it as the author’s report, not reproducible evidence. No runtime tool-loading was tested.
+- This release was staged and verified locally. Publication is human-gated.
+
+The pack is now 252 skills, 1719 leaves.
 ## 1.6.0 — 2026-11-21
 
 ### Added

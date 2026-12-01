@@ -4,7 +4,7 @@ description: 'Producing high-quality labeled data for ML and LLM systems: annota
 license: MIT
 metadata:
   domain: software-engineering
-status: seedling
+  status: seedling
 ---
 
 # Data annotation

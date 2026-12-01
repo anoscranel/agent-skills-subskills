@@ -4,7 +4,7 @@ description: 'Understanding users and testing whether a product works for them: 
 license: MIT
 metadata:
   domain: software-engineering
-status: seedling
+  status: seedling
 ---
 
 # User research

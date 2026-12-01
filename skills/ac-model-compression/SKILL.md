@@ -4,7 +4,7 @@ description: 'Compressing a trained model for deployment: quantization from FP16
 license: MIT
 metadata:
   domain: software-engineering
-status: seedling
+  status: seedling
 ---
 
 # Model compression

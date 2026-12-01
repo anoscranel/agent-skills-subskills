@@ -4,7 +4,7 @@ description: 'Deploying ML models to run on-device at the edge: the on-device-ve
 license: MIT
 metadata:
   domain: software-engineering
-status: seedling
+  status: seedling
 ---
 
 # Edge ML deployment

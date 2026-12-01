@@ -4,7 +4,7 @@ description: 'Leading an organisational change so people actually adopt it: the 
 license: MIT
 metadata:
   domain: collaboration
-status: seedling
+  status: seedling
 ---
 
 # Change management

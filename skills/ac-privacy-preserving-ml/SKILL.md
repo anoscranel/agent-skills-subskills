@@ -4,7 +4,7 @@ description: 'Training and deploying ML under a formal privacy guarantee: differ
 license: MIT
 metadata:
   domain: software-engineering
-status: seedling
+  status: seedling
 ---
 
 # Privacy-preserving ML

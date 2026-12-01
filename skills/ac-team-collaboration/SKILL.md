@@ -4,7 +4,7 @@ description: 'Making a team work well together day to day: explicit working agre
 license: MIT
 metadata:
   domain: collaboration
-status: seedling
+  status: seedling
 ---
 
 # Team collaboration

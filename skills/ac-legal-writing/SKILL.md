@@ -4,7 +4,7 @@ description: 'Writing legal documents clearly and correctly: plain legal languag
 license: MIT
 metadata:
   domain: writing
-status: seedling
+  status: seedling
 ---
 
 # Legal writing

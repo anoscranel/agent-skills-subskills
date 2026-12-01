@@ -4,7 +4,7 @@ description: 'Explaining science and research to non-expert audiences without di
 license: MIT
 metadata:
   domain: writing
-status: seedling
+  status: seedling
 ---
 
 # Science communication

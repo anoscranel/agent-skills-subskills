@@ -4,7 +4,7 @@ description: 'Conducting primary qualitative research: the exploratory research 
 license: MIT
 metadata:
   domain: research-operations
-status: seedling
+  status: seedling
 ---
 
 # Qualitative research methods

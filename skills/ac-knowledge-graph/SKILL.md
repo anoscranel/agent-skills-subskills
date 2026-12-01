@@ -4,7 +4,7 @@ description: 'Representing knowledge as a graph of entities and relationships so
 license: MIT
 metadata:
   domain: software-engineering
-status: seedling
+  status: seedling
 ---
 
 # Knowledge graph

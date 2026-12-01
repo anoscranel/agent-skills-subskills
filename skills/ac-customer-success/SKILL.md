@@ -4,7 +4,7 @@ description: 'Keeping and growing the customers you already won: the customer-su
 license: MIT
 metadata:
   domain: software-engineering
-status: seedling
+  status: seedling
 ---
 
 # Customer success

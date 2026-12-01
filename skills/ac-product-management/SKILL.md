@@ -4,7 +4,7 @@ description: 'Deciding what to build before you build it: product discovery and 
 license: MIT
 metadata:
   domain: software-engineering
-status: seedling
+  status: seedling
 ---
 
 # Product management

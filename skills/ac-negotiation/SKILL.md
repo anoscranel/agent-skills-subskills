@@ -4,7 +4,7 @@ description: 'Reaching agreements with counterparties whose interests partly con
 license: MIT
 metadata:
   domain: collaboration
-status: seedling
+  status: seedling
 ---
 
 # Negotiation

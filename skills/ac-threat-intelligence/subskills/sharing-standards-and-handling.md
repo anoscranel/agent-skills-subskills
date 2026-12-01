@@ -13,7 +13,7 @@ status: seedling
 
 Intelligence is worth more when it can move between organisations and tools without loss. Two OASIS standards do the moving. STIX (Structured Threat Information eXpression) is the data model: a common way to represent indicators, observables, campaigns, threat actors, TTPs and their relationships so a product is machine-readable. TAXII (Trusted Automated eXchange of Intelligence Information) is the transport: the protocol for publishing and subscribing to STIX collections between producers and consumers. Sharing at scale needs both — a format the recipient can parse and a channel that delivers it.
 
-Handling is the other half. The Traffic Light Protocol (TLP) labels how far a piece of intelligence may spread: TLP:RED for the named recipients only, AMBER for the organisation, GREEN for the community, CLEAR for unrestricted. The label is set by the sharer and honoured by the recipient; breaking it burns the source. Legal, contractual and source-sensitivity constraints are recorded with the item, and the most restrictive applicable handling wins when products are combined.
+Handling is the other half. The Traffic Light Protocol (TLP) labels how far a piece of intelligence may spread: TLP:RED for the named recipients only, AMBER for need-to-know sharing within the organisation and its clients, AMBER+STRICT for the organisation only, GREEN for the community, CLEAR for unrestricted. The label is set by the sharer and honoured by the recipient; breaking it burns the source. Legal, contractual and source-sensitivity constraints are recorded with the item, and the most restrictive applicable handling wins when products are combined.
 
 Primary sources: <https://oasis-open.github.io/cti-documentation/> and <https://www.first.org/tlp/>.
 
@@ -37,7 +37,7 @@ Primary sources: <https://oasis-open.github.io/cti-documentation/> and <https://
 ## Anti-patterns
 
 - Sharing intelligence as unstructured prose over email.
-- Re-distributing TLP:AMBER material outside the organisation.
+- Re-distributing TLP:AMBER+STRICT material outside the organisation, or TLP:AMBER beyond need-to-know recipients in the organisation and its clients.
 - Stripping handling labels when re-packaging a feed.
 - STIX without the relationships that make it useful.
 - Ignoring source constraints because the data is convenient.

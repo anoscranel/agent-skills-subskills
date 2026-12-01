@@ -4,7 +4,7 @@ description: 'Running a project from initiation to closure: the project charter 
 license: MIT
 metadata:
   domain: software-engineering
-status: seedling
+  status: seedling
 ---
 
 # Project management
