@@ -2,6 +2,15 @@
 
 All notable changes to this pack. Versions follow [SemVer](https://semver.org/).
 
+## 1.8.0 — 2026-12-01
+
+### Added
+- `ac-business-analysis` (software-engineering, 7 leaves): business-analysis framing · stakeholder analysis · requirements elicitation · requirements analysis · process modelling · gap analysis and validation · traceability and solution evaluation.
+- The craft of establishing what a business needs before a change is designed or built. The seam: product-management decides what product to pursue, spec-writing documents a decided feature, domain-modeling structures the code, task-planning breaks work down — nobody owned eliciting and modelling the underlying business need.
+- Passed a sealed blind routing run (18 pre-registered tasks over a 281-entry catalog): 14 of 14 at top 1, 4 of 4 out-of-scope tasks answered `none`. Independent gate SHIP 0/0.
+
+The pack is now 253 skills, 1726 leaves.
+
 ## 1.7.0 — 2026-12-01
 
 ### Fixed (foundation)
